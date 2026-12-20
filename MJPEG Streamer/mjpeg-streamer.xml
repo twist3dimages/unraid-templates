@@ -15,7 +15,7 @@ It was originally written for embedded devices with very limited resources in te
   <Category/>
   <WebUI>http://[IP]:[PORT:8080]/</WebUI>
   <TemplateURL/>
-  <Icon>https://dashboard.snapcraft.io/site_media/appmedia/2018/01/webcam.png</Icon>
+  <Icon>https://raw.githubusercontent.com/twist3dimages/unraid-templates/main/icons/mjpeg-streamer-icon.png</Icon>
   <ExtraParams/>
   <PostArgs>-i "input_uvc.so -n -d /dev/video0 -r 1920x1080" -o "output_http.so -w  /usr/share/mjpg-streamer/www/"</PostArgs>
   <CPUset/>
