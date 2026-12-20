@@ -22,7 +22,7 @@ To use simply share a video from the source app (e.g. YouTube app) on your phone
   <Category/>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://is2-ssl.mzstatic.com/image/thumb/Purple1/v4/a6/91/ce/a691ce9e-4ce2-ec37-50e8-14d57d8dc4e5/icons.png/1200x630bb.png</Icon>
+  <Icon>https://raw.githubusercontent.com/twist3dimages/unraid-templates/main/icons/pushbullet_ytdl-icon.png</Icon>
   <ExtraParams>--restart=unless-stopped</ExtraParams>
   <PostArgs/>
   <CPUset/>
